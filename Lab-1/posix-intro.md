@@ -49,12 +49,20 @@ make --version
 
 Create your work under the folder currently opened as the VS Code workspace, so source files remain on the host when the container is rebuilt:
 
-```bash
-mkdir -p lab1/src lab1/bin lab1/evidence
-```
+First you will need to clone your working Repository from GitHub and you will create the following folders.
 
-Throughout this lab, **workspace root** means the folder opened in VS Code. It may be `/workspace` in the supplied setup; do not substitute a lecturer's personal filesystem path.
+```bash
+mkdir -p lab1/src lab1/bin lab1/evidence lab1/cli-commands
+```
 
 ## 3. Exercise A: command-line operations
 
+### A1. Read the manual 
+```bash
+cd lab1/cli-commands
+pwd
+man grep
+```
+
+In `man`, use `/pattern` to search, `n` for the next match, and `q` to quit.
 
